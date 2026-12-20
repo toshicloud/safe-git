@@ -1,0 +1,26 @@
+[package]
+name = "toshi-safe-git"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+license = "Apache-2.0 OR MIT"
+authors = ["Toshi contributors"]
+repository = "https://github.com/toshicloud/safe-git"
+description = "Hardened git subprocess execution, environment hygiene, and symlink-safe .git/config and .gitmodules inspection for untrusted repositories"
+readme = "README.md"
+keywords = ["git", "security", "subprocess", "hardening", "sandbox"]
+categories = ["development-tools", "os::unix-apis"]
+include = ["src/**", "tests/**", "Cargo.toml", "README.md", "LICENSE-*"]
+
+[dependencies]
+libc = "0.2"
+toshi-dirfd = { version = "0.1.0", git = "https://github.com/toshicloud/dirfd", rev = "aeb1e846e0c8e11fa65c5cd0453b0b7968e92608" }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+correctness = { level = "warn", priority = -1 }
+complexity = { level = "warn", priority = -1 }
+perf = { level = "warn", priority = -1 }
+style = { level = "warn", priority = -1 }
+dbg_macro = "warn"
+todo = "warn"
