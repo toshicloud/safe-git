@@ -14,7 +14,7 @@ include = ["src/**", "tests/**", "Cargo.toml", "README.md", "LICENSE-*"]
 
 [dependencies]
 libc = "0.2"
-toshi-dirfd = { version = "0.1.0", git = "https://github.com/toshicloud/dirfd", rev = "aeb1e846e0c8e11fa65c5cd0453b0b7968e92608" }
+toshi-dirfd = "0.1.0"
 
 [lints.clippy]
 all = { level = "warn", priority = -1 }
